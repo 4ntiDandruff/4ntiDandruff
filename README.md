@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hizam Nahari
-### Teknisi Perangkat Keras (BNSP) & Praktisi Otomasi Linux
+### Teknisi Perangkat Keras (BNSP) & Operator Sistem AI
 
 <p align="center">
   <a href="./README.md"><img src="https://img.shields.io/badge/%5B%20ID%20Indonesia%20%28Utama%29%20%5D-238636?style=for-the-badge&logo=github&logoColor=white" alt="Bahasa Indonesia" /></a>
@@ -141,6 +141,6 @@ Dokumentasi sertifikat fisik dan portofolio servis ada di: **[megapass.web.id/te
 </p>
 
 **Megapass Intra Solusindo • Sidoarjo, Indonesia**  
-*Teknisi Perangkat Keras (BNSP) & Praktisi Otomasi Linux*
+*Teknisi Perangkat Keras (BNSP) & Operator Sistem AI*
 
 </div>

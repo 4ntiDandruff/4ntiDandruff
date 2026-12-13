@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hizam Nahari
-### Certified Hardware Technician (BNSP) & Linux Systems Automation Practitioner
+### Certified Hardware Technician (BNSP) & AI Systems Operator
 
 <p align="center">
   <a href="./README.md"><img src="https://img.shields.io/badge/%5B%20ID%20Indonesia%20%5D-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="Bahasa Indonesia" /></a>
@@ -141,6 +141,6 @@ Physical certificate documentation and service portfolio: **[megapass.web.id/tek
 </p>
 
 **Megapass Intra Solusindo • Sidoarjo, Indonesia**  
-*Certified Hardware Technician (BNSP) & Linux Systems Automation Practitioner*
+*Certified Hardware Technician (BNSP) & AI Systems Operator*
 
 </div>
